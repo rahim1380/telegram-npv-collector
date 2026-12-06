@@ -1,10 +1,10 @@
 {
   "channels": {
-    "MARAMBASHI": 42119,
+    "MARAMBASHI": 42121,
     "v2ray_Mammad": 2738,
     "levconnect": 2113,
     "iranping24": 2514,
-    "Configvibes": 2076,
+    "Configvibes": 2079,
     "JOFAVPN": 1034,
     "VConfing": 3421,
     "appsooner": 4728,
@@ -20,9 +20,9 @@
     "CloudVPNchannel": 9225,
     "NUFiLTER": 9081,
     "PLANB_NET": 3838,
-    "xxnetwork": 331478,
-    "Alpha_V2ray_Group": 1221263,
-    "RahinGP": 493180,
+    "xxnetwork": 331483,
+    "Alpha_V2ray_Group": 1221266,
+    "RahinGP": 493225,
     "Gp_config": 119805,
     "ProxyShady": 214011
   },
@@ -5031,6 +5031,48 @@
       "message_id": 214010,
       "file": "Gp_config_119725_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
       "sha256": "12978dee17986107fdfb604b4410f0d69692ead7c13bfea98f63789d2eea09e8"
+    },
+    {
+      "published_at": "2026-12-06T04:16:59+00:00",
+      "channel": "Configvibes",
+      "message_id": 2077,
+      "file": "Configvibes_2077__𝜗ৎ Configvibes_.npvt",
+      "sha256": "714dc0afa1993a613898ef45a4edf94c5b6723992532ce75a34e2f179175ba1a"
+    },
+    {
+      "published_at": "2026-12-06T03:48:04+00:00",
+      "channel": "RahinGP",
+      "message_id": 493198,
+      "file": "RahinGP_493198__𝗡𝗜𝗧𝗥𝗨 𝗩𝗜𝗣 _.npvt",
+      "sha256": "8bb6b0b73b0292aca5d8c00c9e1b36e3ae2cc4615564c00eca5544bbccbbf991"
+    },
+    {
+      "published_at": "2026-12-06T04:34:18+00:00",
+      "channel": "RahinGP",
+      "message_id": 493208,
+      "file": "RahinGP_493198__𝗡𝗜𝗧𝗥𝗨 𝗩𝗜𝗣 _.npvt",
+      "sha256": "8bb6b0b73b0292aca5d8c00c9e1b36e3ae2cc4615564c00eca5544bbccbbf991"
+    },
+    {
+      "published_at": "2026-12-06T04:50:01+00:00",
+      "channel": "RahinGP",
+      "message_id": 493217,
+      "file": "RahinGP_493198__𝗡𝗜𝗧𝗥𝗨 𝗩𝗜𝗣 _.npvt",
+      "sha256": "8bb6b0b73b0292aca5d8c00c9e1b36e3ae2cc4615564c00eca5544bbccbbf991"
+    },
+    {
+      "published_at": "2026-12-06T05:10:04+00:00",
+      "channel": "RahinGP",
+      "message_id": 493219,
+      "file": "RahinGP_493198__𝗡𝗜𝗧𝗥𝗨 𝗩𝗜𝗣 _.npvt",
+      "sha256": "8bb6b0b73b0292aca5d8c00c9e1b36e3ae2cc4615564c00eca5544bbccbbf991"
+    },
+    {
+      "published_at": "2026-12-06T05:29:01+00:00",
+      "channel": "RahinGP",
+      "message_id": 493225,
+      "file": "RahinGP_493198__𝗡𝗜𝗧𝗥𝗨 𝗩𝗜𝗣 _.npvt",
+      "sha256": "8bb6b0b73b0292aca5d8c00c9e1b36e3ae2cc4615564c00eca5544bbccbbf991"
     }
   ]
 }
