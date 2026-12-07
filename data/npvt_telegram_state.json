@@ -21,26 +21,12 @@
     "NUFiLTER": 9082,
     "PLANB_NET": 3845,
     "xxnetwork": 331511,
-    "Alpha_V2ray_Group": 1222185,
-    "RahinGP": 494092,
-    "Gp_config": 120231,
-    "ProxyShady": 215581
+    "Alpha_V2ray_Group": 1222189,
+    "RahinGP": 494094,
+    "Gp_config": 120232,
+    "ProxyShady": 215587
   },
   "recent_downloads": [
-    {
-      "published_at": "2026-12-06T16:17:34+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1221666,
-      "file": "Alpha_V2ray_Group_1221657_یک ترابایت پرسرعتتت اختصاصی.npvt",
-      "sha256": "1291ef598decaeb641a0460fd1b3f167896cb6f34489466f5549a99b77b5a3f2"
-    },
-    {
-      "published_at": "2026-12-06T16:17:42+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1221667,
-      "file": "Alpha_V2ray_Group_1221663_نامحدوداختلال شکن_.npvt",
-      "sha256": "d9f9add5c8a9cb08b10318401d6cc88da9fa805ca3cbbedd79e49fcab141f8a4"
-    },
     {
       "published_at": "2026-12-06T16:25:35+00:00",
       "channel": "Alpha_V2ray_Group",
@@ -98,81 +84,11 @@
       "sha256": "850e2953bdd80cffe8abc665d0a1bfbaccef57d07d77b92beaaa57013f2f242c"
     },
     {
-      "published_at": "2026-12-06T16:19:38+00:00",
-      "channel": "RahinGP",
-      "message_id": 493494,
-      "file": "RahinGP_493494_𝗩𝗜𝗣𝗩𝟮𝗿𝗮𝘆𝗡𝗚𝗡𝗣_.npvt",
-      "sha256": "52c0add2204a35abe9926be54d624c4cf9f548317b586990612959ea217994a5"
-    },
-    {
-      "published_at": "2026-12-06T16:21:29+00:00",
-      "channel": "RahinGP",
-      "message_id": 493495,
-      "file": "RahinGP_493494_𝗩𝗜𝗣𝗩𝟮𝗿𝗮𝘆𝗡𝗚𝗡𝗣_.npvt",
-      "sha256": "52c0add2204a35abe9926be54d624c4cf9f548317b586990612959ea217994a5"
-    },
-    {
-      "published_at": "2026-12-06T16:21:02+00:00",
-      "channel": "Gp_config",
-      "message_id": 119960,
-      "file": "Alpha_V2ray_Group_1221657_یک ترابایت پرسرعتتت اختصاصی.npvt",
-      "sha256": "1291ef598decaeb641a0460fd1b3f167896cb6f34489466f5549a99b77b5a3f2"
-    },
-    {
       "published_at": "2026-12-06T16:32:25+00:00",
       "channel": "Gp_config",
       "message_id": 119964,
       "file": "Gp_config_119725_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
       "sha256": "12978dee17986107fdfb604b4410f0d69692ead7c13bfea98f63789d2eea09e8"
-    },
-    {
-      "published_at": "2026-12-06T16:16:16+00:00",
-      "channel": "ProxyShady",
-      "message_id": 214632,
-      "file": "Gp_config_119725_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
-      "sha256": "12978dee17986107fdfb604b4410f0d69692ead7c13bfea98f63789d2eea09e8"
-    },
-    {
-      "published_at": "2026-12-06T16:17:33+00:00",
-      "channel": "ProxyShady",
-      "message_id": 214633,
-      "file": "Alpha_V2ray_Group_1221663_نامحدوداختلال شکن_.npvt",
-      "sha256": "d9f9add5c8a9cb08b10318401d6cc88da9fa805ca3cbbedd79e49fcab141f8a4"
-    },
-    {
-      "published_at": "2026-12-06T16:19:55+00:00",
-      "channel": "ProxyShady",
-      "message_id": 214634,
-      "file": "Gp_config_119692__VASLBOX1_ایرانسل.npvt",
-      "sha256": "5c846b420679c2e41a2d8723210587d8b9820fd6bf348a518125c8e1ac7d0e37"
-    },
-    {
-      "published_at": "2026-12-06T16:20:19+00:00",
-      "channel": "ProxyShady",
-      "message_id": 214635,
-      "file": "Alpha_V2ray_Group_1221663_نامحدوداختلال شکن_.npvt",
-      "sha256": "d9f9add5c8a9cb08b10318401d6cc88da9fa805ca3cbbedd79e49fcab141f8a4"
-    },
-    {
-      "published_at": "2026-12-06T16:21:30+00:00",
-      "channel": "ProxyShady",
-      "message_id": 214636,
-      "file": "Alpha_V2ray_Group_1221657_یک ترابایت پرسرعتتت اختصاصی.npvt",
-      "sha256": "1291ef598decaeb641a0460fd1b3f167896cb6f34489466f5549a99b77b5a3f2"
-    },
-    {
-      "published_at": "2026-12-06T16:21:44+00:00",
-      "channel": "ProxyShady",
-      "message_id": 214637,
-      "file": "Alpha_V2ray_Group_1221663_نامحدوداختلال شکن_.npvt",
-      "sha256": "d9f9add5c8a9cb08b10318401d6cc88da9fa805ca3cbbedd79e49fcab141f8a4"
-    },
-    {
-      "published_at": "2026-12-06T16:22:33+00:00",
-      "channel": "ProxyShady",
-      "message_id": 214638,
-      "file": "Gp_config_119692__VASLBOX1_ایرانسل.npvt",
-      "sha256": "5c846b420679c2e41a2d8723210587d8b9820fd6bf348a518125c8e1ac7d0e37"
     },
     {
       "published_at": "2026-12-06T16:26:01+00:00",
@@ -3888,6 +3804,48 @@
       "published_at": "2026-12-07T16:15:44+00:00",
       "channel": "ProxyShady",
       "message_id": 215580,
+      "file": "Gp_config_120142_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
+      "sha256": "f02b320c0726619407d4d3529c51e026317114a691354fe8b9ff25389552cb6a"
+    },
+    {
+      "published_at": "2026-12-07T16:18:22+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1222186,
+      "file": "Configvibes_2095__𝜗ৎ Configvibes_.npvt",
+      "sha256": "3a31c23fd1ffd6b54aec0ce5bc881bbe83a48099e649594a691e5e9fc94672e2"
+    },
+    {
+      "published_at": "2026-12-07T16:19:39+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1222187,
+      "file": "Alpha_V2ray_Group_1222187_16سرورپرسرعتت ناب موقت.npvt",
+      "sha256": "bc0f222e7e81d956a9b8992d6aa8f64c7235d77c155a065cff81d48381c777bc"
+    },
+    {
+      "published_at": "2026-12-07T16:18:16+00:00",
+      "channel": "ProxyShady",
+      "message_id": 215581,
+      "file": "Configvibes_2095__𝜗ৎ Configvibes_.npvt",
+      "sha256": "3a31c23fd1ffd6b54aec0ce5bc881bbe83a48099e649594a691e5e9fc94672e2"
+    },
+    {
+      "published_at": "2026-12-07T16:19:35+00:00",
+      "channel": "ProxyShady",
+      "message_id": 215582,
+      "file": "Alpha_V2ray_Group_1222187_16سرورپرسرعتت ناب موقت.npvt",
+      "sha256": "bc0f222e7e81d956a9b8992d6aa8f64c7235d77c155a065cff81d48381c777bc"
+    },
+    {
+      "published_at": "2026-12-07T16:21:17+00:00",
+      "channel": "ProxyShady",
+      "message_id": 215585,
+      "file": "Gp_config_119692__VASLBOX1_ایرانسل.npvt",
+      "sha256": "5c846b420679c2e41a2d8723210587d8b9820fd6bf348a518125c8e1ac7d0e37"
+    },
+    {
+      "published_at": "2026-12-07T16:25:41+00:00",
+      "channel": "ProxyShady",
+      "message_id": 215586,
       "file": "Gp_config_120142_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
       "sha256": "f02b320c0726619407d4d3529c51e026317114a691354fe8b9ff25389552cb6a"
     }
