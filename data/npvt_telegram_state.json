@@ -1,12 +1,12 @@
 {
   "channels": {
-    "MARAMBASHI": 42161,
+    "MARAMBASHI": 42162,
     "v2ray_Mammad": 2760,
     "levconnect": 2113,
     "iranping24": 2534,
     "Configvibes": 2101,
     "JOFAVPN": 1038,
-    "VConfing": 3425,
+    "VConfing": 3427,
     "appsooner": 4730,
     "SkyLiink_vpn": 7411,
     "haj_config": 223,
@@ -15,53 +15,18 @@
     "irannodes": 300,
     "V2RAYNG_Outline_VPN": 12350,
     "yorpeanel": 181,
-    "Nexus_Panell": 2023,
+    "Nexus_Panell": 2024,
     "JKVPN": 17639,
     "CloudVPNchannel": 9225,
     "NUFiLTER": 9082,
     "PLANB_NET": 3846,
-    "xxnetwork": 331511,
+    "xxnetwork": 331513,
     "Alpha_V2ray_Group": 1222360,
-    "RahinGP": 494282,
+    "RahinGP": 494326,
     "Gp_config": 120322,
-    "ProxyShady": 215933
+    "ProxyShady": 215972
   },
   "recent_downloads": [
-    {
-      "published_at": "2026-12-06T23:08:45+00:00",
-      "channel": "Configvibes",
-      "message_id": 2093,
-      "file": "Configvibes_2093__𝜗ৎ Configvibes_.npvt",
-      "sha256": "b8a75cc17078cd1bada9685a83ef3bd6137726e7cd0eb36d7b48e0151f082e21"
-    },
-    {
-      "published_at": "2026-12-07T00:30:28+00:00",
-      "channel": "Configvibes",
-      "message_id": 2094,
-      "file": "Configvibes_2094__𝜗ৎ Configvibes_.npvt",
-      "sha256": "599d6c669c1c107564262e5d1d3aff18cf2bf478e1da4cb5cec62fb06154594a"
-    },
-    {
-      "published_at": "2026-12-07T01:18:17+00:00",
-      "channel": "ProxyShady",
-      "message_id": 215059,
-      "file": "Configvibes_2094__𝜗ৎ Configvibes_.npvt",
-      "sha256": "599d6c669c1c107564262e5d1d3aff18cf2bf478e1da4cb5cec62fb06154594a"
-    },
-    {
-      "published_at": "2026-12-07T01:27:49+00:00",
-      "channel": "ProxyShady",
-      "message_id": 215061,
-      "file": "ProxyShady_215061__VASLBOX1_موقت.npvt",
-      "sha256": "ced8cd0c57c790be2f24d2849425ecb55f114b78bb8e046b165e38b3f2fc1f01"
-    },
-    {
-      "published_at": "2026-12-07T01:28:33+00:00",
-      "channel": "ProxyShady",
-      "message_id": 215062,
-      "file": "ProxyShady_214779_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
-      "sha256": "7592adc8c0842dc578a4ab86e1500675f685b2c7e3edc9d2948cd124176fcaa0"
-    },
     {
       "published_at": "2026-12-07T08:53:27+00:00",
       "channel": "v2ray_Mammad",
@@ -3610,6 +3575,13 @@
       "message_id": 215931,
       "file": "Gp_config_120321_پرسرعتتت همه نت تاصبح (10).npvt",
       "sha256": "eaad916b49827dfa4dd3c6393784b74586b28d4a81192b84483f99a55e889f7c"
+    },
+    {
+      "published_at": "2026-12-08T01:31:18+00:00",
+      "channel": "ProxyShady",
+      "message_id": 215972,
+      "file": "ProxyShady_215737__VASLBOX1_ایرانسل.npvt",
+      "sha256": "4b48f550750e1a3a3ae24547ad5cd09e94246afed6c422a47077b3c64f3c5b1a"
     }
   ]
 }
