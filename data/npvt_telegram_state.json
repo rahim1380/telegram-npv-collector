@@ -1,7 +1,7 @@
 {
   "channels": {
     "MARAMBASHI": 42209,
-    "v2ray_Mammad": 2783,
+    "v2ray_Mammad": 2784,
     "levconnect": 2113,
     "iranping24": 2556,
     "Configvibes": 2118,
@@ -19,11 +19,11 @@
     "JKVPN": 17641,
     "CloudVPNchannel": 9229,
     "NUFiLTER": 9088,
-    "PLANB_NET": 3855,
+    "PLANB_NET": 3856,
     "xxnetwork": 331548,
-    "Alpha_V2ray_Group": 1223134,
-    "RahinGP": 495445,
-    "Gp_config": 120801,
+    "Alpha_V2ray_Group": 1223137,
+    "RahinGP": 495476,
+    "Gp_config": 120901,
     "ProxyShady": 217567
   },
   "recent_downloads": [
@@ -194,13 +194,6 @@
       "message_id": 495053,
       "file": "RahinGP_495053_𝐈𝐑 𝐂𝐎𝐍𝐅𝐈𝐆_.npvt",
       "sha256": "cd6e0a2d49ad4e5fc7df89ec9089aa85c9bf43a9c825b015e9ccb95d03f28935"
-    },
-    {
-      "published_at": "2026-12-09T05:38:33+00:00",
-      "channel": "Gp_config",
-      "message_id": 120590,
-      "file": "Gp_config_120590_VpnByZikkO _ N3.npvt",
-      "sha256": "a2f6ad4fb33467363f70c63d5c0d02285506a929bf7315836f07e076f56919e6"
     },
     {
       "published_at": "2026-12-09T06:27:37+00:00",
@@ -2959,6 +2952,13 @@
       "message_id": 217561,
       "file": "Gp_config_120667_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
       "sha256": "daccb1ba552c43f48fad492db5b5beb77b37a9ad189bd8db00d7013f14e8335e"
+    },
+    {
+      "published_at": "2026-12-10T05:34:08+00:00",
+      "channel": "Gp_config",
+      "message_id": 120895,
+      "file": "Gp_config_120895_VpnByZikkO _ N2.npvt",
+      "sha256": "d1d39bfc896cc40478cb8dd21efaf49179e93e7548344d1fd6d8307977b22bc6"
     }
   ]
 }
