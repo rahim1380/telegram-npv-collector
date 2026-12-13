@@ -21,19 +21,12 @@
     "NUFiLTER": 9094,
     "PLANB_NET": 3870,
     "xxnetwork": 331621,
-    "Alpha_V2ray_Group": 1224464,
-    "RahinGP": 497371,
-    "Gp_config": 121893,
-    "ProxyShady": 220289
+    "Alpha_V2ray_Group": 1224466,
+    "RahinGP": 497373,
+    "Gp_config": 121896,
+    "ProxyShady": 220295
   },
   "recent_downloads": [
-    {
-      "published_at": "2026-12-12T08:45:14+00:00",
-      "channel": "v2ray_Mammad",
-      "message_id": 2807,
-      "file": "v2ray_Mammad_2807_13سرور پرسرعتتت تانل موقت.npvt",
-      "sha256": "32a447f5da14b5ec4d42cfc26613c25a95a6c8bcf96dcfa7effdcb5775510cec"
-    },
     {
       "published_at": "2026-12-12T14:04:54+00:00",
       "channel": "v2ray_Mammad",
@@ -369,13 +362,6 @@
       "message_id": 121734,
       "file": "Gp_config_121734_VpnByZikkO _ N16.npvt",
       "sha256": "e8c1514bae657b6c9598ab3acc84ea4d7c6c1dc0d3c5d7f765fd9ed404daea74"
-    },
-    {
-      "published_at": "2026-12-12T08:45:33+00:00",
-      "channel": "ProxyShady",
-      "message_id": 219403,
-      "file": "Gp_config_121338_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
-      "sha256": "782bd4442a5c16672c92a1607b19a2405b0142a263ac59ef76a7af9c98248705"
     },
     {
       "published_at": "2026-12-12T08:50:56+00:00",
@@ -1979,6 +1965,34 @@
       "message_id": 220285,
       "file": "Alpha_V2ray_Group_1224249_YektaCloud _.npvt",
       "sha256": "6791174d1aaaed88a7ccfd9f28f368be35deba23a7f799efd8fe7e3e9f353cb7"
+    },
+    {
+      "published_at": "2026-12-13T08:45:35+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1224465,
+      "file": "Alpha_V2ray_Group_1224459_تانل پرسرعتتت اختصاصی موقت.npvt",
+      "sha256": "5ce0577baec679f71f99ed462460bb325ab23ed194231897e9ced2db9b4d7378"
+    },
+    {
+      "published_at": "2026-12-13T08:44:19+00:00",
+      "channel": "ProxyShady",
+      "message_id": 220289,
+      "file": "ProxyShady_220257__VASLBOX1_.npvt",
+      "sha256": "c0b62ff968b9344f087db58da0e883148970dca945359861b9c20d7815e8877a"
+    },
+    {
+      "published_at": "2026-12-13T08:44:50+00:00",
+      "channel": "ProxyShady",
+      "message_id": 220290,
+      "file": "Alpha_V2ray_Group_1224459_تانل پرسرعتتت اختصاصی موقت.npvt",
+      "sha256": "5ce0577baec679f71f99ed462460bb325ab23ed194231897e9ced2db9b4d7378"
+    },
+    {
+      "published_at": "2026-12-13T08:46:27+00:00",
+      "channel": "ProxyShady",
+      "message_id": 220292,
+      "file": "ProxyShady_220257__VASLBOX1_.npvt",
+      "sha256": "c0b62ff968b9344f087db58da0e883148970dca945359861b9c20d7815e8877a"
     }
   ]
 }
