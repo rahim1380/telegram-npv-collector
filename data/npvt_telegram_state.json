@@ -1,6 +1,6 @@
 {
   "channels": {
-    "MARAMBASHI": 42285,
+    "MARAMBASHI": 42290,
     "v2ray_Mammad": 2829,
     "levconnect": 2113,
     "iranping24": 2583,
@@ -17,12 +17,12 @@
     "yorpeanel": 223,
     "Nexus_Panell": 2037,
     "JKVPN": 17646,
-    "CloudVPNchannel": 9231,
+    "CloudVPNchannel": 9232,
     "NUFiLTER": 9096,
     "PLANB_NET": 3872,
-    "xxnetwork": 331648,
-    "Alpha_V2ray_Group": 1224894,
-    "RahinGP": 497821,
+    "xxnetwork": 331652,
+    "Alpha_V2ray_Group": 1224895,
+    "RahinGP": 497865,
     "Gp_config": 122216,
     "ProxyShady": 221113
   },
@@ -3127,6 +3127,13 @@
       "message_id": 221112,
       "file": "Alpha_V2ray_Group_1224698_نامحدود تقدیم به شما_.npvt",
       "sha256": "532095716b02b9b63d4c751cd4e819fdc442e0a4b66a404626968128583c02a9"
+    },
+    {
+      "published_at": "2026-12-14T04:39:11+00:00",
+      "channel": "RahinGP",
+      "message_id": 497864,
+      "file": "RahinGP_497864__𝗡𝗜𝗧𝗥𝗨 𝗩𝗜𝗣_.npvt",
+      "sha256": "18a0006866e07969380c09c1f22bfbc1ba6670311bdbefefbe1f7a1acee72756"
     }
   ]
 }
