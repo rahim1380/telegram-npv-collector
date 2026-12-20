@@ -21,8 +21,8 @@
     "NUFiLTER": 9096,
     "PLANB_NET": 3899,
     "xxnetwork": 331732,
-    "Alpha_V2ray_Group": 1227721,
-    "RahinGP": 500955,
+    "Alpha_V2ray_Group": 1227725,
+    "RahinGP": 500967,
     "Gp_config": 124408,
     "ProxyShady": 226720
   },
@@ -3734,6 +3734,34 @@
       "published_at": "2026-12-20T00:33:01+00:00",
       "channel": "RahinGP",
       "message_id": 500950,
+      "file": "RahinGP_500899__𝗡𝗜𝗧𝗥𝗨 𝗩𝗜𝗣_.npvt",
+      "sha256": "c6aa667d593f1e997aa4ff89a7a490b1fd384064630d0516a4baffad8989719f"
+    },
+    {
+      "published_at": "2026-12-20T01:51:14+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1227723,
+      "file": "Alpha_V2ray_Group_1227688__VASLBOX1_.npvt",
+      "sha256": "43de2edf65c8adc692183ab3ee2c28858ddec7959c5bc2ce3aa310ba80f404b1"
+    },
+    {
+      "published_at": "2026-12-20T02:01:38+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1227724,
+      "file": "Alpha_V2ray_Group_1227170_YektaCloud _ _ speed.npvt",
+      "sha256": "2dbb3eb5c9b044a0a4d916ded5752ac7fe6cbfb32733c41c7af46cd64e129f38"
+    },
+    {
+      "published_at": "2026-12-20T02:14:06+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1227725,
+      "file": "v2ray_Mammad_2897_پرسرعتتت تمام نت ها تاصبح.npvt",
+      "sha256": "80bfb885190e94907b12c0343c61460f05e0a85d979cf3b72cb67057ba1ac050"
+    },
+    {
+      "published_at": "2026-12-20T01:30:46+00:00",
+      "channel": "RahinGP",
+      "message_id": 500957,
       "file": "RahinGP_500899__𝗡𝗜𝗧𝗥𝗨 𝗩𝗜𝗣_.npvt",
       "sha256": "c6aa667d593f1e997aa4ff89a7a490b1fd384064630d0516a4baffad8989719f"
     }
