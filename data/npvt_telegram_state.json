@@ -21,8 +21,8 @@
     "NUFiLTER": 9096,
     "PLANB_NET": 3899,
     "xxnetwork": 331732,
-    "Alpha_V2ray_Group": 1227707,
-    "RahinGP": 500937,
+    "Alpha_V2ray_Group": 1227713,
+    "RahinGP": 500945,
     "Gp_config": 124396,
     "ProxyShady": 226720
   },
@@ -3687,6 +3687,27 @@
       "message_id": 226718,
       "file": "Alpha_V2ray_Group_1227688__VASLBOX1_.npvt",
       "sha256": "43de2edf65c8adc692183ab3ee2c28858ddec7959c5bc2ce3aa310ba80f404b1"
+    },
+    {
+      "published_at": "2026-12-19T23:39:14+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1227710,
+      "file": "Alpha_V2ray_Group_1227647__VASLBOX1_ایرانسل.npvt",
+      "sha256": "d9e88be384534dae907f88bd67fdbc42425d96ba6df687867fba4f27f5515c3a"
+    },
+    {
+      "published_at": "2026-12-19T23:48:32+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1227712,
+      "file": "Configvibes_2168__ _configvibes.npvt",
+      "sha256": "84c9a7030f52fd9eeb25a7b98ba0d39afb3184b2670603e480d01c41e7ead5c9"
+    },
+    {
+      "published_at": "2026-12-19T23:55:49+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1227713,
+      "file": "Alpha_V2ray_Group_1227170_YektaCloud _ _ speed.npvt",
+      "sha256": "2dbb3eb5c9b044a0a4d916ded5752ac7fe6cbfb32733c41c7af46cd64e129f38"
     }
   ]
 }
