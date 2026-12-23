@@ -1,6 +1,6 @@
 {
   "channels": {
-    "MARAMBASHI": 42456,
+    "MARAMBASHI": 42457,
     "v2ray_Mammad": 2930,
     "levconnect": 2113,
     "iranping24": 2678,
@@ -19,49 +19,14 @@
     "JKVPN": 17651,
     "CloudVPNchannel": 9240,
     "NUFiLTER": 9102,
-    "PLANB_NET": 3912,
+    "PLANB_NET": 3913,
     "xxnetwork": 331755,
     "Alpha_V2ray_Group": 1229027,
-    "RahinGP": 502974,
-    "Gp_config": 125439,
-    "ProxyShady": 229940
+    "RahinGP": 503027,
+    "Gp_config": 125457,
+    "ProxyShady": 230055
   },
   "recent_downloads": [
-    {
-      "published_at": "2026-12-22T05:15:53+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1228607,
-      "file": "Alpha_V2ray_Group_1227863_YektaCloud _.npvt",
-      "sha256": "ba166b1724d8cbe60de2bcb54e8d7e490756a3e1e874ad1e4b29a96dc78af96c"
-    },
-    {
-      "published_at": "2026-12-22T05:18:30+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1228608,
-      "file": "Configvibes_2184__ _configvibes.npvt",
-      "sha256": "ac790920944979069f6236e48fa8b2e6b3a644ff56bf089733ddda25a85cee37"
-    },
-    {
-      "published_at": "2026-12-22T04:36:57+00:00",
-      "channel": "RahinGP",
-      "message_id": 502311,
-      "file": "RahinGP_502311_کانفیگ نت ملی ۳۰ آذر پارت سه.npvt",
-      "sha256": "1fc59b6be76a0652b8dab9f0998a3172ed079eeb46eb4aec93a717e8c3ab9257"
-    },
-    {
-      "published_at": "2026-12-22T05:35:57+00:00",
-      "channel": "Gp_config",
-      "message_id": 125091,
-      "file": "Gp_config_125091_VpnByZikkO _ N1.npvt",
-      "sha256": "e513572b4baa5e6c36c1991283f770487ea75c2afe8983866322f9932e744e15"
-    },
-    {
-      "published_at": "2026-12-22T05:41:12+00:00",
-      "channel": "Gp_config",
-      "message_id": 125094,
-      "file": "Gp_config_124975__VASLBOX1_ایرانسل.npvt",
-      "sha256": "b07d8823c9880e63d6499d53409c2f2b5ac20d54ed6e1b1ae16ccfb00b38c95c"
-    },
     {
       "published_at": "2026-12-22T09:53:02+00:00",
       "channel": "v2ray_Mammad",
@@ -4653,6 +4618,34 @@
       "message_id": 229933,
       "file": "Gp_config_125277__VASLBOX1_.npvt",
       "sha256": "bd94502268ab67df9d3bb3d423f8732c9a6efcfc5f07b9f7a1e7cb2a03a5b0e3"
+    },
+    {
+      "published_at": "2026-12-23T04:37:09+00:00",
+      "channel": "RahinGP",
+      "message_id": 502990,
+      "file": "RahinGP_502990_کانفیگ نت ملی ۱ دی پارت سه.npvt",
+      "sha256": "0c985dea02e95f40166fab1eef87e3a4debe29ccc58b75c7206877d371ad6582"
+    },
+    {
+      "published_at": "2026-12-23T05:37:00+00:00",
+      "channel": "RahinGP",
+      "message_id": 503007,
+      "file": "RahinGP_503007_𝗩𝗜𝗣𝗩𝟮𝗿𝗮𝘆𝗡𝗚𝗡𝗣_.npvt",
+      "sha256": "70a2bb01a2f1fdf1e30533aaa73de1680b75b9bb132f1e30495243c286437c04"
+    },
+    {
+      "published_at": "2026-12-23T05:34:17+00:00",
+      "channel": "Gp_config",
+      "message_id": 125451,
+      "file": "Gp_config_125277__VASLBOX1_.npvt",
+      "sha256": "bd94502268ab67df9d3bb3d423f8732c9a6efcfc5f07b9f7a1e7cb2a03a5b0e3"
+    },
+    {
+      "published_at": "2026-12-23T05:34:48+00:00",
+      "channel": "Gp_config",
+      "message_id": 125453,
+      "file": "Gp_config_125453_VpnByZikkO _ N2.npvt",
+      "sha256": "3a756aa677988cbbb94eea6d0058d6f71c03c61b17f36f6f5e03e46fd7ac2efb"
     }
   ]
 }
