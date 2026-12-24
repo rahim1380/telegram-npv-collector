@@ -11,7 +11,7 @@
     "SkyLiink_vpn": 7420,
     "haj_config": 259,
     "V2RAYROZ": 24438,
-    "PasargadConfig": 1829,
+    "PasargadConfig": 1830,
     "irannodes": 428,
     "V2RAYNG_Outline_VPN": 12389,
     "yorpeanel": 261,
@@ -19,42 +19,14 @@
     "JKVPN": 17653,
     "CloudVPNchannel": 9240,
     "NUFiLTER": 9102,
-    "PLANB_NET": 3916,
+    "PLANB_NET": 3917,
     "xxnetwork": 331757,
-    "Alpha_V2ray_Group": 1229681,
-    "RahinGP": 503636,
-    "Gp_config": 125668,
-    "ProxyShady": 231092
+    "Alpha_V2ray_Group": 1229687,
+    "RahinGP": 503707,
+    "Gp_config": 125757,
+    "ProxyShady": 231218
   },
   "recent_downloads": [
-    {
-      "published_at": "2026-12-23T04:37:09+00:00",
-      "channel": "RahinGP",
-      "message_id": 502990,
-      "file": "RahinGP_502990_کانفیگ نت ملی ۱ دی پارت سه.npvt",
-      "sha256": "0c985dea02e95f40166fab1eef87e3a4debe29ccc58b75c7206877d371ad6582"
-    },
-    {
-      "published_at": "2026-12-23T05:37:00+00:00",
-      "channel": "RahinGP",
-      "message_id": 503007,
-      "file": "RahinGP_503007_𝗩𝗜𝗣𝗩𝟮𝗿𝗮𝘆𝗡𝗚𝗡𝗣_.npvt",
-      "sha256": "70a2bb01a2f1fdf1e30533aaa73de1680b75b9bb132f1e30495243c286437c04"
-    },
-    {
-      "published_at": "2026-12-23T05:34:17+00:00",
-      "channel": "Gp_config",
-      "message_id": 125451,
-      "file": "Gp_config_125277__VASLBOX1_.npvt",
-      "sha256": "bd94502268ab67df9d3bb3d423f8732c9a6efcfc5f07b9f7a1e7cb2a03a5b0e3"
-    },
-    {
-      "published_at": "2026-12-23T05:34:48+00:00",
-      "channel": "Gp_config",
-      "message_id": 125453,
-      "file": "Gp_config_125453_VpnByZikkO _ N2.npvt",
-      "sha256": "3a756aa677988cbbb94eea6d0058d6f71c03c61b17f36f6f5e03e46fd7ac2efb"
-    },
     {
       "published_at": "2026-12-23T09:15:50+00:00",
       "channel": "Configvibes",
@@ -4828,6 +4800,41 @@
       "message_id": 231091,
       "file": "Gp_config_125232_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
       "sha256": "a656bca542383be1d9bf42f8d03836123bfa9830baa17b8140ef7f7d4062de42"
+    },
+    {
+      "published_at": "2026-12-24T05:42:31+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1229686,
+      "file": "ProxyShady_231083_YektaCloud _.npvt",
+      "sha256": "78b4d8b7137ec77adc73ab39149e9e438873923bb1bfc204da1c143d0fa918ca"
+    },
+    {
+      "published_at": "2026-12-24T05:55:06+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1229687,
+      "file": "Alpha_V2ray_Group_1229687__VASLBOX1_موقت.npvt",
+      "sha256": "ea3f1929ea1fb4b3442022b2077e9d44365aa667d37123a61685c36cdc68bbcb"
+    },
+    {
+      "published_at": "2026-12-24T04:37:13+00:00",
+      "channel": "RahinGP",
+      "message_id": 503674,
+      "file": "RahinGP_503674_کانفیگ نت ملی ۲ دی پارت سه.npvt",
+      "sha256": "98c33518d06afc4d134d5a5b494fb9e2d2bbd7bd0ce7306baf7c5b3fea554b70"
+    },
+    {
+      "published_at": "2026-12-24T05:31:18+00:00",
+      "channel": "Gp_config",
+      "message_id": 125755,
+      "file": "Gp_config_125755_VpnByZikkO _ N1.npvt",
+      "sha256": "20f3e0edae32425b7a5622c8e6ec5aede24d6d36c7689f00abbe3121435201cc"
+    },
+    {
+      "published_at": "2026-12-24T05:41:16+00:00",
+      "channel": "Gp_config",
+      "message_id": 125757,
+      "file": "Alpha_V2ray_Group_1229687__VASLBOX1_موقت.npvt",
+      "sha256": "ea3f1929ea1fb4b3442022b2077e9d44365aa667d37123a61685c36cdc68bbcb"
     }
   ]
 }
