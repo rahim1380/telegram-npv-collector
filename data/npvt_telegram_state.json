@@ -1,7 +1,7 @@
 {
   "channels": {
-    "MARAMBASHI": 42528,
-    "v2ray_Mammad": 2977,
+    "MARAMBASHI": 42529,
+    "v2ray_Mammad": 2978,
     "levconnect": 2113,
     "iranping24": 2698,
     "Configvibes": 2245,
@@ -12,7 +12,7 @@
     "haj_config": 262,
     "V2RAYROZ": 24496,
     "PasargadConfig": 1840,
-    "irannodes": 456,
+    "irannodes": 459,
     "V2RAYNG_Outline_VPN": 12401,
     "yorpeanel": 264,
     "Nexus_Panell": 2080,
@@ -21,145 +21,12 @@
     "NUFiLTER": 9103,
     "PLANB_NET": 3931,
     "xxnetwork": 331774,
-    "Alpha_V2ray_Group": 1231133,
-    "RahinGP": 505956,
-    "Gp_config": 126650,
-    "ProxyShady": 235326
+    "Alpha_V2ray_Group": 1231168,
+    "RahinGP": 505995,
+    "Gp_config": 126657,
+    "ProxyShady": 235375
   },
   "recent_downloads": [
-    {
-      "published_at": "2026-12-26T15:09:33+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1230722,
-      "file": "Alpha_V2ray_Group_1230163_YektaCloud _.npvt",
-      "sha256": "2874f3cdfbb7195b6f7ed71cb68679f07138a80384c6fea37b006c8fa0995e6d"
-    },
-    {
-      "published_at": "2026-12-26T14:57:15+00:00",
-      "channel": "Gp_config",
-      "message_id": 126425,
-      "file": "Gp_config_126425_VpnByZikkO _ N11.npvt",
-      "sha256": "682aef895feef067397233b92e2e8f6c5e8655876738a7892a746d1345fafd07"
-    },
-    {
-      "published_at": "2026-12-26T14:53:36+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234159,
-      "file": "Gp_config_126280__VASLBOX1_.npvt",
-      "sha256": "74e981f2d167e6a810b6dc72f036193312ff5c5eee51c34e3e802e9035a5e6b7"
-    },
-    {
-      "published_at": "2026-12-26T14:53:53+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234160,
-      "file": "Alpha_V2ray_Group_1229504__VASLBOX1_ایرانسل.npvt",
-      "sha256": "3a2d832ea7515b511ebc7f03d83ddde8481302de8ed4d4dea3a206e29f21fb75"
-    },
-    {
-      "published_at": "2026-12-26T15:01:37+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234166,
-      "file": "Gp_config_126280__VASLBOX1_.npvt",
-      "sha256": "74e981f2d167e6a810b6dc72f036193312ff5c5eee51c34e3e802e9035a5e6b7"
-    },
-    {
-      "published_at": "2026-12-26T15:03:54+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234167,
-      "file": "Configvibes_2230__ _configvibes.npvt",
-      "sha256": "8e2e6592534407a479665032de83f4b44de6865c2324094814ffcbfd7b1fee44"
-    },
-    {
-      "published_at": "2026-12-26T15:07:09+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234170,
-      "file": "Alpha_V2ray_Group_1229504__VASLBOX1_ایرانسل.npvt",
-      "sha256": "3a2d832ea7515b511ebc7f03d83ddde8481302de8ed4d4dea3a206e29f21fb75"
-    },
-    {
-      "published_at": "2026-12-26T15:08:14+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234171,
-      "file": "Alpha_V2ray_Group_1230163_YektaCloud _.npvt",
-      "sha256": "2874f3cdfbb7195b6f7ed71cb68679f07138a80384c6fea37b006c8fa0995e6d"
-    },
-    {
-      "published_at": "2026-12-26T15:09:23+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234172,
-      "file": "Gp_config_126280__VASLBOX1_.npvt",
-      "sha256": "74e981f2d167e6a810b6dc72f036193312ff5c5eee51c34e3e802e9035a5e6b7"
-    },
-    {
-      "published_at": "2026-12-26T15:10:16+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234174,
-      "file": "Alpha_V2ray_Group_1229504__VASLBOX1_ایرانسل.npvt",
-      "sha256": "3a2d832ea7515b511ebc7f03d83ddde8481302de8ed4d4dea3a206e29f21fb75"
-    },
-    {
-      "published_at": "2026-12-26T15:14:58+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234176,
-      "file": "Gp_config_126280__VASLBOX1_.npvt",
-      "sha256": "74e981f2d167e6a810b6dc72f036193312ff5c5eee51c34e3e802e9035a5e6b7"
-    },
-    {
-      "published_at": "2026-12-26T15:18:13+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234179,
-      "file": "Gp_config_126280__VASLBOX1_.npvt",
-      "sha256": "74e981f2d167e6a810b6dc72f036193312ff5c5eee51c34e3e802e9035a5e6b7"
-    },
-    {
-      "published_at": "2026-12-26T15:18:53+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234180,
-      "file": "Configvibes_2230__ _configvibes.npvt",
-      "sha256": "8e2e6592534407a479665032de83f4b44de6865c2324094814ffcbfd7b1fee44"
-    },
-    {
-      "published_at": "2026-12-26T15:22:58+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234185,
-      "file": "Alpha_V2ray_Group_1229504__VASLBOX1_ایرانسل.npvt",
-      "sha256": "3a2d832ea7515b511ebc7f03d83ddde8481302de8ed4d4dea3a206e29f21fb75"
-    },
-    {
-      "published_at": "2026-12-26T15:26:20+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234188,
-      "file": "Gp_config_126280__VASLBOX1_.npvt",
-      "sha256": "74e981f2d167e6a810b6dc72f036193312ff5c5eee51c34e3e802e9035a5e6b7"
-    },
-    {
-      "published_at": "2026-12-26T15:27:04+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234189,
-      "file": "Gp_config_126280__VASLBOX1_.npvt",
-      "sha256": "74e981f2d167e6a810b6dc72f036193312ff5c5eee51c34e3e802e9035a5e6b7"
-    },
-    {
-      "published_at": "2026-12-26T15:28:31+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234192,
-      "file": "Gp_config_126280__VASLBOX1_.npvt",
-      "sha256": "74e981f2d167e6a810b6dc72f036193312ff5c5eee51c34e3e802e9035a5e6b7"
-    },
-    {
-      "published_at": "2026-12-26T15:33:55+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234196,
-      "file": "Configvibes_2230__ _configvibes.npvt",
-      "sha256": "8e2e6592534407a479665032de83f4b44de6865c2324094814ffcbfd7b1fee44"
-    },
-    {
-      "published_at": "2026-12-26T15:35:10+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234198,
-      "file": "Alpha_V2ray_Group_1229504__VASLBOX1_ایرانسل.npvt",
-      "sha256": "3a2d832ea7515b511ebc7f03d83ddde8481302de8ed4d4dea3a206e29f21fb75"
-    },
     {
       "published_at": "2026-12-26T17:47:46+00:00",
       "channel": "Configvibes",
@@ -257,20 +124,6 @@
       "message_id": 126465,
       "file": "Gp_config_126465_VpnByZikkO _ N13.npvt",
       "sha256": "5cfa4702d7ce0c67e3e904c96d3ec7952214e77713f2e721cc2e31b147a6adb2"
-    },
-    {
-      "published_at": "2026-12-26T15:41:42+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234201,
-      "file": "Gp_config_126280__VASLBOX1_.npvt",
-      "sha256": "74e981f2d167e6a810b6dc72f036193312ff5c5eee51c34e3e802e9035a5e6b7"
-    },
-    {
-      "published_at": "2026-12-26T15:42:42+00:00",
-      "channel": "ProxyShady",
-      "message_id": 234203,
-      "file": "Alpha_V2ray_Group_1229504__VASLBOX1_ایرانسل.npvt",
-      "sha256": "3a2d832ea7515b511ebc7f03d83ddde8481302de8ed4d4dea3a206e29f21fb75"
     },
     {
       "published_at": "2026-12-26T15:46:45+00:00",
@@ -3953,6 +3806,230 @@
       "message_id": 235324,
       "file": "ProxyShady_234572__VASLBOX1_ایرانسل.npvt",
       "sha256": "b230ac22fb03b55998c542fb4f84b4bd2f8608100900cadd0cfccb650b702a73"
+    },
+    {
+      "published_at": "2026-12-27T15:13:52+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1231159,
+      "file": "Alpha_V2ray_Group_1230908_YektaCloud _.npvt",
+      "sha256": "4ec3414ca7a3c582d2e3d3711e15bace2ec2b671b26961f29af038a119cc7324"
+    },
+    {
+      "published_at": "2026-12-27T15:19:00+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1231160,
+      "file": "Configvibes_2241__ _configvibes.npvt",
+      "sha256": "249fe55e8fae56457f629a982f2c708e28198f2713eb9c3024757ef9562bac6b"
+    },
+    {
+      "published_at": "2026-12-27T15:29:10+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1231166,
+      "file": "Alpha_V2ray_Group_1230947__config_star1_.npvt",
+      "sha256": "bdbf8e1ef605db4e3375d20cb1b0a2ad37bd4030f1b2b032d0a7e7e068a85233"
+    },
+    {
+      "published_at": "2026-12-27T15:31:59+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1231167,
+      "file": "Alpha_V2ray_Group_1231167_تانل پرسرعتتت ناب موقت.npvt",
+      "sha256": "e01563a0614f886079f8f8ba8baf77cfde06ea1995c304f3536f92a04a0e9fa2"
+    },
+    {
+      "published_at": "2026-12-27T15:38:06+00:00",
+      "channel": "Gp_config",
+      "message_id": 126656,
+      "file": "Alpha_V2ray_Group_1231167_تانل پرسرعتتت ناب موقت.npvt",
+      "sha256": "e01563a0614f886079f8f8ba8baf77cfde06ea1995c304f3536f92a04a0e9fa2"
+    },
+    {
+      "published_at": "2026-12-27T14:55:26+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235327,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
+    },
+    {
+      "published_at": "2026-12-27T14:56:06+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235328,
+      "file": "Gp_config_126398_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
+      "sha256": "594c175c99dffb393afd4b89d3021ec2560c4476554160d50946f8520af21d73"
+    },
+    {
+      "published_at": "2026-12-27T14:57:11+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235331,
+      "file": "ProxyShady_235267__SHADOW_NET1 - _.npvt",
+      "sha256": "f70f8a7f0f056dafc64abec4b1679e83f342961948487d974387739221bcb517"
+    },
+    {
+      "published_at": "2026-12-27T15:02:11+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235333,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
+    },
+    {
+      "published_at": "2026-12-27T15:03:53+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235334,
+      "file": "Configvibes_2241__ _configvibes.npvt",
+      "sha256": "249fe55e8fae56457f629a982f2c708e28198f2713eb9c3024757ef9562bac6b"
+    },
+    {
+      "published_at": "2026-12-27T15:04:26+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235336,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
+    },
+    {
+      "published_at": "2026-12-27T15:05:20+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235337,
+      "file": "ProxyShady_234572__VASLBOX1_ایرانسل.npvt",
+      "sha256": "b230ac22fb03b55998c542fb4f84b4bd2f8608100900cadd0cfccb650b702a73"
+    },
+    {
+      "published_at": "2026-12-27T15:06:08+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235338,
+      "file": "Gp_config_126398_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
+      "sha256": "594c175c99dffb393afd4b89d3021ec2560c4476554160d50946f8520af21d73"
+    },
+    {
+      "published_at": "2026-12-27T15:06:22+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235339,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
+    },
+    {
+      "published_at": "2026-12-27T15:13:49+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235345,
+      "file": "Alpha_V2ray_Group_1230908_YektaCloud _.npvt",
+      "sha256": "4ec3414ca7a3c582d2e3d3711e15bace2ec2b671b26961f29af038a119cc7324"
+    },
+    {
+      "published_at": "2026-12-27T15:15:01+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235346,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
+    },
+    {
+      "published_at": "2026-12-27T15:16:06+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235348,
+      "file": "Gp_config_126398_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
+      "sha256": "594c175c99dffb393afd4b89d3021ec2560c4476554160d50946f8520af21d73"
+    },
+    {
+      "published_at": "2026-12-27T15:17:28+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235349,
+      "file": "ProxyShady_234572__VASLBOX1_ایرانسل.npvt",
+      "sha256": "b230ac22fb03b55998c542fb4f84b4bd2f8608100900cadd0cfccb650b702a73"
+    },
+    {
+      "published_at": "2026-12-27T15:18:54+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235350,
+      "file": "Configvibes_2241__ _configvibes.npvt",
+      "sha256": "249fe55e8fae56457f629a982f2c708e28198f2713eb9c3024757ef9562bac6b"
+    },
+    {
+      "published_at": "2026-12-27T15:20:38+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235351,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
+    },
+    {
+      "published_at": "2026-12-27T15:20:47+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235352,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
+    },
+    {
+      "published_at": "2026-12-27T15:25:38+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235356,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
+    },
+    {
+      "published_at": "2026-12-27T15:26:04+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235357,
+      "file": "Gp_config_126398_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
+      "sha256": "594c175c99dffb393afd4b89d3021ec2560c4476554160d50946f8520af21d73"
+    },
+    {
+      "published_at": "2026-12-27T15:28:52+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235358,
+      "file": "Alpha_V2ray_Group_1230947__config_star1_.npvt",
+      "sha256": "bdbf8e1ef605db4e3375d20cb1b0a2ad37bd4030f1b2b032d0a7e7e068a85233"
+    },
+    {
+      "published_at": "2026-12-27T15:31:54+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235361,
+      "file": "Alpha_V2ray_Group_1231167_تانل پرسرعتتت ناب موقت.npvt",
+      "sha256": "e01563a0614f886079f8f8ba8baf77cfde06ea1995c304f3536f92a04a0e9fa2"
+    },
+    {
+      "published_at": "2026-12-27T15:33:24+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235362,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
+    },
+    {
+      "published_at": "2026-12-27T15:33:55+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235363,
+      "file": "Configvibes_2241__ _configvibes.npvt",
+      "sha256": "249fe55e8fae56457f629a982f2c708e28198f2713eb9c3024757ef9562bac6b"
+    },
+    {
+      "published_at": "2026-12-27T15:36:07+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235366,
+      "file": "Gp_config_126398_𝐕2𝐫𝐚𝐲_𝐀𝐌  _ _.npvt",
+      "sha256": "594c175c99dffb393afd4b89d3021ec2560c4476554160d50946f8520af21d73"
+    },
+    {
+      "published_at": "2026-12-27T15:36:54+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235367,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
+    },
+    {
+      "published_at": "2026-12-27T15:37:50+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235368,
+      "file": "Alpha_V2ray_Group_1231167_تانل پرسرعتتت ناب موقت.npvt",
+      "sha256": "e01563a0614f886079f8f8ba8baf77cfde06ea1995c304f3536f92a04a0e9fa2"
+    },
+    {
+      "published_at": "2026-12-27T15:39:12+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235370,
+      "file": "ProxyShady_234572__VASLBOX1_ایرانسل.npvt",
+      "sha256": "b230ac22fb03b55998c542fb4f84b4bd2f8608100900cadd0cfccb650b702a73"
+    },
+    {
+      "published_at": "2026-12-27T15:39:15+00:00",
+      "channel": "ProxyShady",
+      "message_id": 235371,
+      "file": "ProxyShady_235314__VASLBOX1_.npvt",
+      "sha256": "b4b5e246010f61fab2a51862c1b904499e0a7b3242ba8b4723188d967c555100"
     }
   ]
 }
