@@ -22,9 +22,9 @@
     "PLANB_NET": 3933,
     "xxnetwork": 331784,
     "Alpha_V2ray_Group": 1231364,
-    "RahinGP": 506428,
+    "RahinGP": 506433,
     "Gp_config": 126790,
-    "ProxyShady": 236021
+    "ProxyShady": 236034
   },
   "recent_downloads": [
     {
@@ -4597,6 +4597,13 @@
       "message_id": 126790,
       "file": "Gp_config_126790__VASLBOX1_.npvt",
       "sha256": "bc06c3f56f6cdc3515597d5bdb81dbd69eb5cf3c53ffe4910a42fd36e69a12b0"
+    },
+    {
+      "published_at": "2026-12-28T06:12:32+00:00",
+      "channel": "ProxyShady",
+      "message_id": 236032,
+      "file": "Alpha_V2ray_Group_1231321__SHADOW_NET1 - _.npvt",
+      "sha256": "71a9a8163ef0cc2d7271199202eeb1271af4f1ebb7c7d29b83a240b188788b9c"
     }
   ]
 }
