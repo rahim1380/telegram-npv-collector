@@ -1,6 +1,6 @@
 {
   "channels": {
-    "MARAMBASHI": 42532,
+    "MARAMBASHI": 42535,
     "v2ray_Mammad": 2985,
     "levconnect": 2113,
     "iranping24": 2722,
@@ -19,21 +19,14 @@
     "JKVPN": 17655,
     "CloudVPNchannel": 9242,
     "NUFiLTER": 9103,
-    "PLANB_NET": 3932,
-    "xxnetwork": 331777,
+    "PLANB_NET": 3933,
+    "xxnetwork": 331784,
     "Alpha_V2ray_Group": 1231364,
-    "RahinGP": 506270,
-    "Gp_config": 126772,
-    "ProxyShady": 235896
+    "RahinGP": 506428,
+    "Gp_config": 126790,
+    "ProxyShady": 236021
   },
   "recent_downloads": [
-    {
-      "published_at": "2026-12-27T04:31:37+00:00",
-      "channel": "Configvibes",
-      "message_id": 2239,
-      "file": "Configvibes_2239__ _configvibes.npvt",
-      "sha256": "2ccc06ba970778e2717d71b6fd396c558251ca280590d4814501fbbb585cb990"
-    },
     {
       "published_at": "2026-12-27T07:16:44+00:00",
       "channel": "Alpha_V2ray_Group",
@@ -54,13 +47,6 @@
       "message_id": 1230916,
       "file": "Configvibes_2239__ _configvibes.npvt",
       "sha256": "2ccc06ba970778e2717d71b6fd396c558251ca280590d4814501fbbb585cb990"
-    },
-    {
-      "published_at": "2026-12-27T05:36:30+00:00",
-      "channel": "Gp_config",
-      "message_id": 126538,
-      "file": "Gp_config_126538_VpnByZikkO _ N1.npvt",
-      "sha256": "7d7662283fb6649d5f0c03230b2bb1e60d8a94b28aa419448a13f6128fd0b28d"
     },
     {
       "published_at": "2026-12-27T06:48:03+00:00",
@@ -4597,6 +4583,20 @@
       "message_id": 235895,
       "file": "Alpha_V2ray_Group_1231362_پرسرعتتت تمامی نت هاتاظهر.npvt",
       "sha256": "d6ead762d0307bade450858c758b05b9557ed6b22fcd64fcbb4ce15a31da1e06"
+    },
+    {
+      "published_at": "2026-12-28T05:30:55+00:00",
+      "channel": "Gp_config",
+      "message_id": 126787,
+      "file": "Gp_config_126787_VpnByZikkO _ N1.npvt",
+      "sha256": "bdfcb0ddb2c251d61684ae67ef5bdef75501dbda541b1adc8d64bc8e789fa9cc"
+    },
+    {
+      "published_at": "2026-12-28T05:46:49+00:00",
+      "channel": "Gp_config",
+      "message_id": 126790,
+      "file": "Gp_config_126790__VASLBOX1_.npvt",
+      "sha256": "bc06c3f56f6cdc3515597d5bdb81dbd69eb5cf3c53ffe4910a42fd36e69a12b0"
     }
   ]
 }
