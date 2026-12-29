@@ -21,19 +21,12 @@
     "NUFiLTER": 9104,
     "PLANB_NET": 3937,
     "xxnetwork": 331805,
-    "Alpha_V2ray_Group": 1231695,
-    "RahinGP": 507256,
-    "Gp_config": 127147,
-    "ProxyShady": 237711
+    "Alpha_V2ray_Group": 1231699,
+    "RahinGP": 507260,
+    "Gp_config": 127153,
+    "ProxyShady": 237720
   },
   "recent_downloads": [
-    {
-      "published_at": "2026-12-28T07:51:34+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1231370,
-      "file": "Alpha_V2ray_Group_1231362_پرسرعتتت تمامی نت هاتاظهر.npvt",
-      "sha256": "d6ead762d0307bade450858c758b05b9557ed6b22fcd64fcbb4ce15a31da1e06"
-    },
     {
       "published_at": "2026-12-28T07:57:45+00:00",
       "channel": "Alpha_V2ray_Group",
@@ -42,46 +35,11 @@
       "sha256": "71a9a8163ef0cc2d7271199202eeb1271af4f1ebb7c7d29b83a240b188788b9c"
     },
     {
-      "published_at": "2026-12-28T07:49:13+00:00",
-      "channel": "Gp_config",
-      "message_id": 126814,
-      "file": "Gp_config_126814_VpnByZikkO _ N3.npvt",
-      "sha256": "58f8f57c3081840233159f78c79d9d6bf39021b84e733b2de8fa3aa0b0bf8163"
-    },
-    {
       "published_at": "2026-12-28T07:59:38+00:00",
       "channel": "Gp_config",
       "message_id": 126816,
       "file": "Gp_config_126790__VASLBOX1_.npvt",
       "sha256": "bc06c3f56f6cdc3515597d5bdb81dbd69eb5cf3c53ffe4910a42fd36e69a12b0"
-    },
-    {
-      "published_at": "2026-12-28T07:45:42+00:00",
-      "channel": "ProxyShady",
-      "message_id": 236123,
-      "file": "ProxyShady_236054_𝐕2𝐫𝐚𝐲_𝐀𝐌 _ _.npvt",
-      "sha256": "f3ab3e33e928ba78d78bf71fbe16b85401ed45921a55d497558d1fc1ea06a9a4"
-    },
-    {
-      "published_at": "2026-12-28T07:48:17+00:00",
-      "channel": "ProxyShady",
-      "message_id": 236124,
-      "file": "ProxyShady_236038__VASLBOX1_ .npvt",
-      "sha256": "19553784dedd2714fd59902b7e8b1e5db1e4ed072cedd0959c68629d47642a27"
-    },
-    {
-      "published_at": "2026-12-28T07:48:54+00:00",
-      "channel": "ProxyShady",
-      "message_id": 236126,
-      "file": "Configvibes_2250__ _configvibes.npvt",
-      "sha256": "4c563a5ca880d2365458118982093e70dac33c5ad93851a6f1dcb8160be06ea4"
-    },
-    {
-      "published_at": "2026-12-28T07:50:22+00:00",
-      "channel": "ProxyShady",
-      "message_id": 236131,
-      "file": "Alpha_V2ray_Group_1231362_پرسرعتتت تمامی نت هاتاظهر.npvt",
-      "sha256": "d6ead762d0307bade450858c758b05b9557ed6b22fcd64fcbb4ce15a31da1e06"
     },
     {
       "published_at": "2026-12-28T07:55:24+00:00",
@@ -5045,6 +5003,48 @@
       "message_id": 237708,
       "file": "ProxyShady_236054_𝐕2𝐫𝐚𝐲_𝐀𝐌 _ _.npvt",
       "sha256": "f3ab3e33e928ba78d78bf71fbe16b85401ed45921a55d497558d1fc1ea06a9a4"
+    },
+    {
+      "published_at": "2026-12-29T07:51:55+00:00",
+      "channel": "Alpha_V2ray_Group",
+      "message_id": 1231699,
+      "file": "Alpha_V2ray_Group_1231633__SHADOW_NET1 - _.npvt",
+      "sha256": "b97b85c2315ed1f2502ccfd7d23e9519be10739f42db274e3553965b68c207f2"
+    },
+    {
+      "published_at": "2026-12-29T07:47:03+00:00",
+      "channel": "Gp_config",
+      "message_id": 127150,
+      "file": "Gp_config_127150_VpnByZikkO _ N3.npvt",
+      "sha256": "3b76c7c37f781364b960d22ebcc9ec061414ec666f824fe3252590c7aec0ff19"
+    },
+    {
+      "published_at": "2026-12-29T07:45:52+00:00",
+      "channel": "ProxyShady",
+      "message_id": 237709,
+      "file": "Gp_config_126989__VASLBOX1_.npvt",
+      "sha256": "2b1df5bae76400289d6d7c323af2bd5471d312738f2ca2f598f3c991c2912436"
+    },
+    {
+      "published_at": "2026-12-29T07:51:36+00:00",
+      "channel": "ProxyShady",
+      "message_id": 237714,
+      "file": "Gp_config_126989__VASLBOX1_.npvt",
+      "sha256": "2b1df5bae76400289d6d7c323af2bd5471d312738f2ca2f598f3c991c2912436"
+    },
+    {
+      "published_at": "2026-12-29T07:52:07+00:00",
+      "channel": "ProxyShady",
+      "message_id": 237717,
+      "file": "Gp_config_126989__VASLBOX1_.npvt",
+      "sha256": "2b1df5bae76400289d6d7c323af2bd5471d312738f2ca2f598f3c991c2912436"
+    },
+    {
+      "published_at": "2026-12-29T07:52:36+00:00",
+      "channel": "ProxyShady",
+      "message_id": 237718,
+      "file": "Alpha_V2ray_Group_1231633__SHADOW_NET1 - _.npvt",
+      "sha256": "b97b85c2315ed1f2502ccfd7d23e9519be10739f42db274e3553965b68c207f2"
     }
   ]
 }
