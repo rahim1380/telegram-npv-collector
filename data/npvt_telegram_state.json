@@ -1,7 +1,7 @@
 {
   "channels": {
     "MARAMBASHI": 42594,
-    "v2ray_Mammad": 3050,
+    "v2ray_Mammad": 3056,
     "levconnect": 2113,
     "iranping24": 2791,
     "Configvibes": 2292,
@@ -33,34 +33,6 @@
       "message_id": 3031,
       "file": "v2ray_Mammad_3031_پرسرعتتت کل نت ها ویژه اختلال.npvt",
       "sha256": "efb18f07e0517369b8fe9a7e0a277fdbfcf3b7c26e4fdcb0aeaa332550f21299"
-    },
-    {
-      "published_at": "2027-01-01T05:04:06+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1233209,
-      "file": "Alpha_V2ray_Group_1232916_YektaCloud _.npvt",
-      "sha256": "0f88aec7a6323bd3757687e2c86f7ab6aed57009ef837559cc4411070e3e976b"
-    },
-    {
-      "published_at": "2027-01-01T05:04:29+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1233210,
-      "file": "Alpha_V2ray_Group_1233210_پرسرعتتت کل نت ها تاظهر_ (1).npvt",
-      "sha256": "1c91f677b22e579fdc2e77ee25b4fa9ac5fc72df606dfbe38be79aea02258090"
-    },
-    {
-      "published_at": "2027-01-01T05:10:15+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1233211,
-      "file": "Configvibes_2287__ _configvibes.npvt",
-      "sha256": "72cbb7320290a5febfb4a65fc5244274ee649ea0f479fe11f7827c81ea04793a"
-    },
-    {
-      "published_at": "2027-01-01T05:15:40+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1233213,
-      "file": "Alpha_V2ray_Group_1232916_YektaCloud _.npvt",
-      "sha256": "0f88aec7a6323bd3757687e2c86f7ab6aed57009ef837559cc4411070e3e976b"
     },
     {
       "published_at": "2027-01-01T05:53:56+00:00",
@@ -4800,6 +4772,13 @@
       "message_id": 510492,
       "file": "RahinGP_510492_sorena_ (1).npvt",
       "sha256": "9cfbfaf57c4ee81f036fc890c90177a08299490e7c05f39a60fd3270f0679d43"
+    },
+    {
+      "published_at": "2027-01-02T05:34:04+00:00",
+      "channel": "v2ray_Mammad",
+      "message_id": 3055,
+      "file": "v2ray_Mammad_3055_اختصاصی پرسرعتتت کم حجم.npvt",
+      "sha256": "75bb253a28ea7cbec1bce3e3ed4cf1c2b5124771c4b66d578d4896b3a3bac7ed"
     }
   ]
 }
