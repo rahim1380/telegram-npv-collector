@@ -22,25 +22,11 @@
     "PLANB_NET": 3962,
     "xxnetwork": 331822,
     "Alpha_V2ray_Group": 1234937,
-    "RahinGP": 510966,
-    "Gp_config": 130254,
-    "ProxyShady": 246957
+    "RahinGP": 510973,
+    "Gp_config": 130265,
+    "ProxyShady": 246980
   },
   "recent_downloads": [
-    {
-      "published_at": "2027-01-01T09:40:11+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1233504,
-      "file": "Configvibes_2287__ _configvibes.npvt",
-      "sha256": "72cbb7320290a5febfb4a65fc5244274ee649ea0f479fe11f7827c81ea04793a"
-    },
-    {
-      "published_at": "2027-01-01T09:45:30+00:00",
-      "channel": "Alpha_V2ray_Group",
-      "message_id": 1233508,
-      "file": "Alpha_V2ray_Group_1233508_مخصوص نت ملی_.npvt",
-      "sha256": "ee13d5c8e4e4c0f4fd945225ad52fa981c9638b5fd5cfaa8f11796671f3a8641"
-    },
     {
       "published_at": "2027-01-01T09:50:20+00:00",
       "channel": "Alpha_V2ray_Group",
@@ -126,13 +112,6 @@
       "sha256": "0f88aec7a6323bd3757687e2c86f7ab6aed57009ef837559cc4411070e3e976b"
     },
     {
-      "published_at": "2027-01-01T09:43:13+00:00",
-      "channel": "RahinGP",
-      "message_id": 509262,
-      "file": "RahinGP_509262_𝗩𝗜𝗣𝗩𝟮𝗿𝗮𝘆𝗡𝗚𝗡𝗣 (تست).npvt",
-      "sha256": "16ede73c17ef171a8bfc2cb0654855e144074c0ad77ea316474c737f790989bc"
-    },
-    {
       "published_at": "2027-01-01T09:55:09+00:00",
       "channel": "Gp_config",
       "message_id": 128217,
@@ -166,41 +145,6 @@
       "message_id": 128249,
       "file": "Gp_config_128249__ XMAX FAST _.npvt",
       "sha256": "1a636816a6d16c5c6c583f7765d2555bb99b1e2dc83ac2abd03e3f0b382c1516"
-    },
-    {
-      "published_at": "2027-01-01T09:40:06+00:00",
-      "channel": "ProxyShady",
-      "message_id": 242095,
-      "file": "Configvibes_2287__ _configvibes.npvt",
-      "sha256": "72cbb7320290a5febfb4a65fc5244274ee649ea0f479fe11f7827c81ea04793a"
-    },
-    {
-      "published_at": "2027-01-01T09:40:58+00:00",
-      "channel": "ProxyShady",
-      "message_id": 242097,
-      "file": "v2ray_Mammad_3031_پرسرعتتت کل نت ها ویژه اختلال.npvt",
-      "sha256": "efb18f07e0517369b8fe9a7e0a277fdbfcf3b7c26e4fdcb0aeaa332550f21299"
-    },
-    {
-      "published_at": "2027-01-01T09:44:55+00:00",
-      "channel": "ProxyShady",
-      "message_id": 242106,
-      "file": "Alpha_V2ray_Group_1233508_مخصوص نت ملی_.npvt",
-      "sha256": "ee13d5c8e4e4c0f4fd945225ad52fa981c9638b5fd5cfaa8f11796671f3a8641"
-    },
-    {
-      "published_at": "2027-01-01T09:45:31+00:00",
-      "channel": "ProxyShady",
-      "message_id": 242108,
-      "file": "ProxyShady_241078__VASLBOX1_.npvt",
-      "sha256": "916f81a75b26171692946098a9632da35f214c54776fd58c534b50bacd7b21b5"
-    },
-    {
-      "published_at": "2027-01-01T09:45:43+00:00",
-      "channel": "ProxyShady",
-      "message_id": 242110,
-      "file": "ProxyShady_241807_𝐕2𝐫𝐚𝐲_𝐀𝐌 𝐅𝐀𝐒𝐓 _ _.npvt",
-      "sha256": "86f8806566a9306add5418950db1e65e01ef22f04ac4d4d90ba77f3fc954cf79"
     },
     {
       "published_at": "2027-01-01T09:46:41+00:00",
@@ -4037,6 +3981,13 @@
       "message_id": 246951,
       "file": "ProxyShady_244899__VASLBOX1_.npvt",
       "sha256": "78422d2d51a36f09e1929febeedaab9b46d78373505c146ec7a56e08460fe5ac"
+    },
+    {
+      "published_at": "2027-01-02T09:41:01+00:00",
+      "channel": "ProxyShady",
+      "message_id": 246955,
+      "file": "Gp_config_128755_𝐕2𝐫𝐚𝐲_𝐀𝐌 _ _.npvt",
+      "sha256": "1db52e3e4ede887c2c913dc8b80b8b7549886119c5f3d75f1ee48535fd84223e"
     }
   ]
 }
